@@ -1,0 +1,10 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements" xsi="http://www.w3.org/2001/XMLSchema-instance" engine="UnityEngine.UIElements" editor="UnityEditor.UIElements" noNamespaceSchemaLocation="../../UIElementsSchema/UIElements.xsd" editor-extension-mode="False">
+    <ui:VisualElement name="VBox" style="flex-grow: 1;">
+        <ui:VisualElement name="HBox" style="flex-grow: 1;">
+            <ui:IntegerField label="Covers Left:" value="12" name="CoversLeftIntegerField" picking-mode="Ignore" readonly="false" binding-path="coversLeft" focusable="false" usage-hints="None" style="-unity-font-style: bold; -unity-text-align: middle-left; flex-direction: column; align-items: flex-start; justify-content: flex-start; align-self: flex-start; display: flex; visibility: visible; overflow: hidden; flex-basis: auto; flex-shrink: 0; flex-wrap: nowrap; width: 25%; font-size: 24px;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="HBox" style="flex-grow: 1; justify-content: flex-end;">
+            <ui:Label tabindex="-1" text="MOVE: [W,A,S,D]&#10;UP/DOWN : [Space, Left-Shift]&#10;LEFT/RIGHT: [Q,E] " parse-escape-sequences="true" display-tooltip-when-elided="true" name="InstructionsLabel" style="font-size: 17%; -unity-font-style: bold;" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>
